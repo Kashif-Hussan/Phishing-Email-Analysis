@@ -6,7 +6,7 @@ Phishing Email Investigation
 
 <p align="left">
   <img
-    src="C:\Users\syedk\OneDrive\Pictures\1-amazon-prime-email.png"
+    src="https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163550.png?raw=true"
     alt="Email Header Analysis"
     width="100%"
   />
@@ -19,7 +19,7 @@ The original email headers were examined to identify the sender, recipient, deli
 
 ### Extracted Email Headers
 
-![Email Header Analysis](C:\Users\syedk\OneDrive\Pictures\1-amazon-prime-email.png)
+![Email Header Analysis](https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163550.png?raw=true)
 
 
 ##  Authentication Results
