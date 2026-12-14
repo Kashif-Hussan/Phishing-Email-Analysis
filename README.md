@@ -1,5 +1,38 @@
 # AmazonPrime Phishing Email Analysis
-Phishing Email Investigation  
+Phishing Email Investigation 
+
+ What is a Phishing Email? 
+
+A **phishing email** is a fake message designed to trick you into:
+
+- Clicking a dangerous link  
+- Giving personal information (resume, phone number, login credentials, bank details)  
+- Downloading harmful attachments  
+- Believing false claims (job offer, warnings, urgent alerts)
+
+Attackers make the email look professional so users trust it.
+
+Phishing = **Deception + Social Engineering**
+
+---
+
+
+Screenshot of the Email Body
+
+
+
+![Email Body]()
+
+### What we see in the screenshot:
+
+- The title: **Amazon Prime**  
+- Highlighted payment declined
+- Big orange **Update Payment Now** button  
+- Generic greeting: “Hello”
+
+This looks convincing, but contains many red flags.
+
+
 ---
 
 <h3 align="left">📩 Email Header Analysis</h3>
@@ -11,15 +44,6 @@ Phishing Email Investigation
     width="100%"
   />
 </p>
-
-
-## 📩 4. Email Header Analysis
-
-The original email headers were examined to identify the sender, recipient, delivery information, and email authentication results.
-
-### Extracted Email Headers
-
-![Email Header Analysis](https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163550.png?raw=true)
 
 
 ##  Authentication Results
