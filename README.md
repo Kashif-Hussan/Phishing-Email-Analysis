@@ -13,6 +13,15 @@ Phishing Email Investigation
 </p>
 
 
+## 📩 4. Email Header Analysis
+
+The original email headers were examined to identify the sender, recipient, delivery information, and email authentication results.
+
+### Extracted Email Headers
+
+![Email Header Analysis](C:\Users\syedk\OneDrive\Pictures\1-amazon-prime-email.png)
+
+
 ##  Authentication Results
 
 | Check | Result | Details |
