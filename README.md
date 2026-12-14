@@ -2,11 +2,11 @@
 Phishing Email Investigation  
 ---
 
-<h3 align="center">📩 Email Header Analysis</h3>
+<h3 align="left">📩 Email Header Analysis</h3>
 
-<p align="center">
+<p align="left">
   <img
-    src="screenshots/email-header-analysis.png"
+    src=""\amazon-prime-email.png""
     alt="Email Header Analysis"
     width="100%"
   />
