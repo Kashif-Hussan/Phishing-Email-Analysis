@@ -2,15 +2,16 @@
 Phishing Email Investigation  
 ---
 
-##  Email Header Analysis
+<h3 align="center">📩 Email Header Analysis</h3>
 
-| Field | Value |
-|---|---|
-| From | no-reply@amazon-support-secure.example |
-| To | user@bargemohammedhafeez@gmail.com |
-| Subject | Urgent: Your Amazon Prime Membership is on Hold |
-| Return-Path | no-reply@amazon-support-secure.example |
-| Message-ID | <training-sample-001@amazon-support-secure.example> |
+<p align="center">
+  <img
+    src="screenshots/email-header-analysis.png"
+    alt="Email Header Analysis"
+    width="100%"
+  />
+</p>
+
 
 ##  Authentication Results
 
