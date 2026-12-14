@@ -1,16 +1,19 @@
 # AmazonPrime Phishing Email Analysis
-Phishing Email Investigation 
+
 
  What is a Phishing Email? 
 
 A **phishing email** is a fake message designed to trick you into:
 
-- Clicking a dangerous link  
+- Clicking a dangerous link
+ 
 - Giving personal information (resume, phone number, login credentials, bank details)  
+
 - Downloading harmful attachments  
+
 - Believing false claims (job offer, warnings, urgent alerts)
 
-Attackers make the email look professional so users trust it.
+- Attackers make the email look professional so users trust it.
 
 Phishing = **Deception + Social Engineering**
 
@@ -21,7 +24,7 @@ Screenshot of the Email Body
 
 
 
-![Email Body]()
+![Email Body](https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163550.png?raw=true)
 
 ### What we see in the screenshot:
 
@@ -106,9 +109,11 @@ This looks convincing, but contains many red flags.
 - MXToolbox
 - VirusTotal
 - URLScan.io
+- browserling.com
 - Google Admin Toolbox
 - Email Header Analyzer
-
+- cyberchef
+  
 ---
 
 **Disclaimer:** This is a simulated phishing email created for educational and defensive cybersecurity training.
