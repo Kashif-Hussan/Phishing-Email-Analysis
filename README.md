@@ -6,7 +6,7 @@ Phishing Email Investigation
 
 <p align="left">
   <img
-    src=""\amazon-prime-email.png""
+    src="C:\Users\syedk\OneDrive\Pictures\1-amazon-prime-email.png"
     alt="Email Header Analysis"
     width="100%"
   />
