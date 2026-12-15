@@ -78,7 +78,7 @@ This looks convincing, but contains many red flags.
 ##  Email Summary
 
 - **Claimed Brand:** Amazon Prime
-- **Sender Domain:** amazon-support-secure.example
+- **Sender Domain:** amazon-support-secure.com
 - **Domain Mismatch:** Yes
 - **Security Risk:** High
 
