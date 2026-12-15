@@ -42,7 +42,7 @@ This looks convincing, but contains many red flags.
 
 <p align="left">
   <img
-    src="https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163550.png?raw=true"
+    src="https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163555.png?raw=true"
     alt="Email Header Analysis"
     width="100%"
   />
