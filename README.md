@@ -63,8 +63,8 @@ This looks convincing, but contains many red flags.
 | Field | Details |
 |---|---|
 | Visible Link Text | Update Payment Now |
-| Actual URL | `https://prime-update-account-secure.example/login?verify=update` |
-| Domain | `prime-update-account-secure.example` |
+| Actual URL | `https://prime-update-account-secure.com/login?verify=update` |
+| Domain | `prime-update-account-secure.com` |
 | Claimed Brand | Amazon Prime |
 | Verdict | Suspicious – Phishing Simulation |
 
