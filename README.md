@@ -24,7 +24,7 @@ Screenshot of the Email Body
 
 
 
-![Email Body](https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163550.png?raw=true)
+![Email Body](https://github.com/Kashif-Hussan/Phishing-Email-Analysis/blob/main/Screenshots/Screenshot%202026-12-14%20163543.png?raw=true)
 
 ### What we see in the screenshot:
 
